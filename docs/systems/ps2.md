@@ -8,9 +8,10 @@
 
 ## Emulator/Core
 
-| Name | Platform | Documentation |
-| --- | --- | --- |
-| AetherSX2 | RK3588, S922X, RK3399, SD865 | [www.aethersx2.com/archive](https://www.aethersx2.com/archive/) |
+| Name | Documentation |
+| --- | --- |
+| AetherSX2 | [www.aethersx2.com/archive](https://www.aethersx2.com/archive/) |
+| ARMSX2 | [armsx2.net/docs](https://armsx2.net/docs) |
 
 ## Bios
 
@@ -21,3 +22,4 @@
 | PCSX2 | SCPH-70012.bin | `roms/bios/pcsx2/bios` |
 | LRPS2 | [see details](https://docs.libretro.com/library/pcsx2/#bios) | `roms/bios/pcsx2/bios` |
 | AetherSX2 | SCPH-70012.bin | `/roms/bios/aethersx2/bios` |
+| ARMSX2 | SCPH-70012.bin | `/roms/bios/armsx2` |
