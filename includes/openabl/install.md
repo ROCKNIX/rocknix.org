@@ -14,6 +14,11 @@
 - Launch the 'Handheld Settings' app, navigate to 'Advanced' -> 'Root Scripts' and import the `backup_abl.sh` and `flash_abl.sh` scripts from the `openabl` folder on Internal Storage.
 - Navigate to 'Script Management' and run the `backup_abl.sh` script to backup your current ABL.
 - After backup, navigate to 'Script Management' and run the `flash_abl.sh` script to flash OpenABL.
+{%- elif abl_scripts == 'rg_settings' %}
+- Enable Developer Mode in Android.
+- Launch the built-in 'RG Settings' app, tap 'Import Root Scripts' and import the `backup_abl.sh` and `flash_abl.sh` scripts from the `openabl` folder on Internal Storage.
+- Tap 'Manage Root Scripts', then tap the play icon next to `backup_abl.sh` to backup your current ABL.
+- After backup, tap the play icon next to `flash_abl.sh` to flash OpenABL.
 {%- else %}
 - Execute as root the `backup_abl.sh` script from the Internal Storage to backup your current ABL.
 - After backup, execute as root the `flash_abl.sh` script to flash OpenABL.
