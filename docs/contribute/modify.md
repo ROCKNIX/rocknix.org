@@ -94,6 +94,44 @@ scp ${SSH_OPTS} ~/distribution/release/ROCKNIX-${DEVICE}.${ARCH}-${TIMESTAMP}.ta
     ssh ${SSH_OPTS} root@{HOST} reboot
 ```
 
+## Building a Modified Kernel
+By default, Rocknix accommodates lower-end devices by disabling unnecessary features of the Linux kernel. If you need to add some of these features back, whether it be for development or a hobby project, the process is relatively straightforward.
+
+Depending on your system, the compilation process could take anywhere from a few minutes to a few hours. If you're cross-compiling, expect it to take a while.
+
+!!! tip "For personal projects, it may be easier to set new features to 'built-in' so that they load automatically."  
+!!! warning "Before building the kernel for an existing installation, make sure you're using the same source code that your release was based on."
+
+``` bash linenums="1"
+make docker-shell
+export DEVICE=RK3588 ARCH=aarch64
+
+# Build the toolchain for cross-compilation (if applicable)
+./scripts/build toolchain
+# Configure the kernel
+./tools/adjust_kernel_config menuconfig
+# Start compiling
+./scripts/build linux
+
+exit
+```
+!!! note "The first and last lines should be omitted if building outside of Docker."
+
+The resulting kernel image can be a little hard to find. You can use these commands to find the kernel and its modules respectively:
+``` bash
+find . -type f -path "*boot/Image"
+find . -type d -path "*base/lib/modules"
+```
+
+## Installing the Modified Kernel
+Installing your freshly-compiled kernel is simple:  
+
+1. Take out your device's SD card and navigate to the **ROCKNIX** partition. 
+2. Rename **KERNEL** to **KERNEL.bak**. 
+3. Copy your new **Image** to the ROCKNIX partition and rename it to **KERNEL**. 
+
+If you've added new module files, you can place them in your STORAGE partition and load them through `insmod` or `modprobe`. Keep in mind that the read-only filesystem contains its own modules as well.
+
 ## Common File Locations
 
 Below is a reference for the locations of files you may frequently interact with while modifying ROCKNIX
