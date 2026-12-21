@@ -30,6 +30,7 @@ We provide builds for the following devices:
   * [AYANEO Pocket EVO](ayaneo/pocket-evo)
   * [AYANEO Pocket DS](ayaneo/pocket-ds)
   * [AYANEO Pocket S2](ayaneo/pocket-s2)
+  * [AYANEO Pocket MICRO 2](ayaneo/pocket-micro2)
 * Ayn
   * [Ayn Odin 2](ayn/odin2)
   * [Ayn Odin 2 Portal](ayn/odin2portal)
