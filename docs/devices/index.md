@@ -29,12 +29,16 @@ We provide builds for the following devices:
   * [AYANEO Pocket DMG](ayaneo/pocket-dmg)
   * [AYANEO Pocket EVO](ayaneo/pocket-evo)
   * [AYANEO Pocket DS](ayaneo/pocket-ds)
+  * [AYANEO Pocket S](ayaneo/pocket-s)
+  * [AYANEO Pocket S Mini](ayaneo/pocket-s-mini)
   * [AYANEO Pocket S2](ayaneo/pocket-s2)
 * Ayn
+  * [Ayn Odin](ayn/odin)
   * [Ayn Odin 2](ayn/odin2)
   * [Ayn Odin 2 Portal](ayn/odin2portal)
   * [Ayn Odin 2 Mini](ayn/odin2mini)
   * [Ayn Thor (SM8550)](ayn/thor-sm8550)
+  * [Ayn Thor Lite](ayn/thor-lite)
   * [Ayn Odin 3](ayn/odin3)
 * GameForce
   * [GameForce Ace](gameforce/gameforce-ace) 
@@ -42,10 +46,16 @@ We provide builds for the following devices:
   * [Odroid Go Advance](hardkernel/odroid-go-advance)
   * [Odroid Go Super](hardkernel/odroid-go-super)
   * [Odroid Go Ultra](hardkernel/odroid-go-ultra)
+* KONKR
+  * [KONKR Pocket FIT](konkr/pocket-fit)
+  * [KONKR Pocket FIT Elite](konkr/pocket-fit-elite)
 * MagicX 
   * [XU Mini M](magicx/xu-mini-m)
 * Mangmi
   * [Air X](mangmi/air-x)
+  * [Air Y](mangmi/air-y)
+  * [Air Y Pro](mangmi/air-y-pro)
+  * [Pocket Max](mangmi/pocket-max)
 * Powkiddy
   * [RGB10](powkiddy/rgb10)
   * [RGB10 Max 3 Pro](powkiddy/rgb10-max-3-pro)
@@ -62,9 +72,13 @@ We provide builds for the following devices:
 * Retroid
   * [Retroid Pocket 5](retroid/retroid-pocket-5)
   * [Retroid Pocket 6](retroid/retroid-pocket-6)
+  * [Retroid Pocket Classic](retroid/retroid-pocket-classic)
+  * [Retroid Pocket Duo Lite](retroid/retroid-pocket-duo-lite)
   * [Retroid Pocket Flip2](retroid/retroid-pocket-flip2)
   * [Retroid Pocket Mini](retroid/retroid-pocket-mini)
   * [Retroid Pocket Nova](retroid/retroid-pocket-nova)
+* TrimUI
+  * [TrimUI Brick Hammer Pro U](trimui/brick-hammer-pro-u)
 * Unbranded
   * [Game Console R33S](unbranded/game-console-r33s)
   * [Game Console R35S R36S](unbranded/game-console-r35s-r36s)

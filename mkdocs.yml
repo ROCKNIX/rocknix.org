@@ -84,6 +84,7 @@ nav:
       - Packages: contribute/packages.md
     - Play:
       - Install: play/install.md
+      - OpenABL (Qualcomm): play/openabl.md
       - Install (internal): play/installtointernal.md
       - Update: play/update.md
       - Add Games: play/add-games.md
@@ -242,12 +243,16 @@ nav:
         - AYANEO Pocket DMG: devices/ayaneo/pocket-dmg.md
         - AYANEO Pocket EVO: devices/ayaneo/pocket-evo.md
         - AYANEO Pocket DS: devices/ayaneo/pocket-ds.md
+        - AYANEO Pocket S: devices/ayaneo/pocket-s.md
+        - AYANEO Pocket S Mini: devices/ayaneo/pocket-s-mini.md
         - AYANEO Pocket S2: devices/ayaneo/pocket-s2.md
       - Ayn:
+        - Ayn Odin: devices/ayn/odin.md
         - Ayn Odin 2: devices/ayn/odin2.md
         - Ayn Odin 2 Mini: devices/ayn/odin2mini.md
         - Ayn Odin 2 Portal: devices/ayn/odin2portal.md
         - Ayn Thor (SM8550): devices/ayn/thor-sm8550.md
+        - Ayn Thor Lite: devices/ayn/thor-lite.md
         - Ayn Odin 3: devices/ayn/odin3.md
       - GameForce:
         - GameForce Ace: devices/gameforce/gameforce-ace.md
@@ -255,10 +260,16 @@ nav:
         - Odroid Go Advance: devices/hardkernel/odroid-go-advance.md
         - Odroid Go Super: devices/hardkernel/odroid-go-super.md
         - Odroid Go Ultra: devices/hardkernel/odroid-go-ultra.md
+      - KONKR:
+        - KONKR Pocket FIT: devices/konkr/pocket-fit.md
+        - KONKR Pocket FIT Elite: devices/konkr/pocket-fit-elite.md
       - MagicX:
         - XU Mini M: devices/magicx/xu-mini-m.md
       - Mangmi:
         - Air X: devices/mangmi/air-x.md
+        - Air Y: devices/mangmi/air-y.md
+        - Air Y Pro: devices/mangmi/air-y-pro.md
+        - Pocket Max: devices/mangmi/pocket-max.md
       - Powkiddy:
         - RGB10: devices/powkiddy/rgb10.md
         - RGB10 Max 3 Pro: devices/powkiddy/rgb10-max-3-pro.md
@@ -275,9 +286,13 @@ nav:
       - Retroid:
         - Retroid Pocket 5: devices/retroid/retroid-pocket-5.md
         - Retroid Pocket 6: devices/retroid/retroid-pocket-6.md
+        - Retroid Pocket Classic: devices/retroid/retroid-pocket-classic.md
+        - Retroid Pocket Duo Lite: devices/retroid/retroid-pocket-duo-lite.md
         - Retroid Pocket Flip2: devices/retroid/retroid-pocket-flip2.md
         - Retroid Pocket Mini: devices/retroid/retroid-pocket-mini.md
         - Retroid Pocket Nova: devices/retroid/retroid-pocket-nova.md
+      - TrimUI:
+        - Brick Hammer Pro U: devices/trimui/brick-hammer-pro-u.md
       - Unbranded:
         - Game Console R33S: devices/unbranded/game-console-r33s.md
         - Game Console R35S/R36S: devices/unbranded/game-console-r35s-r36s.md

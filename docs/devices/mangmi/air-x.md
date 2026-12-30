@@ -58,13 +58,14 @@ First download the `SM6115` version of ROCKNIX from the [Latest Nightly Build](h
 ### Step 2: Install OpenABL
 
 {%set abl_scripts = 'run_script_as_root' %}
+{%set abl_soc = 'SM6115' %}
 {%include 'openabl/install.md' %}
 
 !!! note "If GammaOS is installed rather than stock Android, run the `backup_abl.sh` and `flash_abl.sh` scripts in an Android Debug Bridge (adb) shell."
 
 ### Step 3: Configure OpenABL
 
-{%set abl_device = "MQ65 / MQ66 as appropriate" %}
+{%set abl_device = "MQ65 / MQ66 / MQ66B as appropriate" %}
 {%include 'openabl/configure.md' %}
 
 ## Additional References

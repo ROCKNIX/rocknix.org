@@ -24,9 +24,20 @@ search:
 | :material-lightbulb-on: Joystick LEDS | Supports selecting from a set of colors, battery level status, <br>  or turning the joystick LEDS off. |
 | :material-sleep: Suspend | See: [Fake Suspend](../../../configure/fake-suspend) |
 
-## Flashing OpenABL
+## Installation
 
+### Step 1: Image SD card
+
+First download the `SM8550` version of ROCKNIX and follow the instructions listed on the [Install](../../../play/install/) page.
+
+### Step 2: Install OpenABL
+
+{%set abl_soc = 'SM8550' %}
 {%include 'openabl/install.md' %}
+
+### Step 3: Configure OpenABL
+
+{%set abl_device = "'AYN Odin 2 Portal'" %}
 {%include 'openabl/configure.md' %}
 
 ## Controls
