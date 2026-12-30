@@ -66,6 +66,7 @@ First download the `SM7675` version of ROCKNIX from the [Latest Nightly Build](h
 ### Step 2: Install OpenABL
 
 {%set abl_scripts = 'rg_settings' %}
+{%set abl_soc = 'SM7675' %}
 {%include 'openabl/install.md' %}
 
 ??? note "Alternative: flash OpenABL with fastboot"

@@ -25,9 +25,20 @@ search:
 | :material-vibrate: Rumble                                                                               | Can be turned on or off in Emulation Station under <br> Controller & Bluetooth Settings > Enable Rumble |
 | :material-sleep: Suspend | See: [Fake Suspend](../../../configure/fake-suspend) |
 
-## Flashing OpenABL
+## Installation
 
+### Step 1: Image SD card
+
+First download the `SM8550` version of ROCKNIX and follow the instructions listed on the [Install](../../../play/install/) page.
+
+### Step 2: Install OpenABL
+
+{%set abl_soc = 'SM8550' %}
 {%include 'openabl/install.md' %}
+
+### Step 3: Configure OpenABL
+
+{%set abl_device = "'AYN Thor'" %}
 {%include 'openabl/configure.md' %}
 
 ## Controls

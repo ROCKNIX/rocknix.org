@@ -57,6 +57,7 @@ First download the `SM8250` version of ROCKNIX from the [Latest Nightly Build](h
 ### Step 2: Install OpenABL
 
 {%set abl_scripts = 'run_script_as_root' %}
+{%set abl_soc = 'SM8250' %}
 {%include 'openabl/install.md' %}
 
 ### Step 3: Configure OpenABL

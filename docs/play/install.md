@@ -2,6 +2,9 @@
 
 ROCKNIX is installed by downloading an image for your device, flashing it to an SD Card (or your device's internal storage) and then booting the device to start the install process.
 
+!!! note "Qualcomm devices"
+    Devices with a Qualcomm chip also need the OpenABL bootloader. See [OpenABL](openabl.md) to check whether this applies to your device.
+
 ## Option 1: ROCKNIX Image Burner (Windows users)
 
 * Download the latest version of the ROCKNIX Image Burner from the [releases page](https://github.com/ROCKNIX/ImageBurner/releases/latest).
